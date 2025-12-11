@@ -1,0 +1,256 @@
+:root {
+    --primary-color: #055a05; /* forest green */
+    --secondary-color: #f4a261; /* warm sand */
+    --accent1-color: #264653; /* dark slate blue */
+    --accent2-color: #e9c46a; /* light golden yellow */
+    --heading-font: "Times New Roman", "Georgia", serif;
+    --body-font: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
+}
+
+header, main, footer {
+    width: 840px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--accent1-color);
+    display: grid; /* Use grid for header layout */
+    grid-template-columns: 1fr auto; /* Logo and nav */
+    align-items: center; /* Center items vertically */
+    padding: 10px; /* Add padding for spacing */
+}
+
+nav {
+    display: flex; /* Use flex for navigation */
+    gap: 16px; /* Space between nav items */
+}
+
+h1, h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+section, article {
+    margin: 16px;
+    padding: 8px;
+}
+
+.sociallinks {
+    display: flex; /* Flexbox for social links */
+    justify-content: flex-end; /* Align to the right */
+}
+
+.sociallinks a {
+    text-decoration: none;
+}
+
+.sociallinks img {
+    width: 50px; /* Set a specific width for social media icons */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero article img {
+    float: right;
+    width: 125px;
+}
+
+figure {
+    margin: 0; /* Reset margin for figures */
+}
+
+figcaption {
+    text-align: center; /* Center captions under images */
+    font-style: italic; /* Italicize captions */
+}
+
+.footer {
+    display: flex; /* Flex layout for footer */
+    justify-content: flex-end; /* Align items to the right */
+    padding: 10px;
+}
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #004466; /* rafting theme color */
+  padding: 1rem;
+}
+
+header .logo {
+  height: 60px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover,
+header nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+/* Main Content */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #004466;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+/* Company Info */
+.company-info address {
+  font-style: normal;
+  background: #e6f2f5;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+/* Google Map */
+.google-map iframe {
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Employee Profiles */
+.employee-profiles {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.employee {
+  text-align: center;
+  max-width: 200px;
+}
+
+.employee img {
+  width: 100%;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+/* Contact Form */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #e6f2f5;
+  padding: 1.5rem;
+  border-radius: 5px;
+}
+
+.contact-form label {
+  font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.contact-form fieldset {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.contact-form legend {
+  font-weight: bold;
+  color: #004466;
+}
+
+.contact-form button {
+  background-color: #004466;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #006699;
+}
+
+/* Footer */
+footer {
+  background-color: #004466;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+footer .sociallinks {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+footer .sociallinks img {
+  transition: transform 0.3s ease;
+}
+
+footer .sociallinks img:hover {
+  transform: scale(1.1);
+}
